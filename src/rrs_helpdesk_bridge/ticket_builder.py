@@ -456,6 +456,9 @@ def build_ticket_values(
         "source": ticket_signature(report.manifest.client_id, issue),
         "count": 1,
         "last_occurred": last_occurred(report),
+        # With the company's "Auto assign User" option on, helpdesk_mgmt would
+        # make the API user responsible; a person takes the ticket.
+        "user_id": False,
     }
     if partner_id is not None:
         values["partner_id"] = partner_id

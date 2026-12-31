@@ -307,6 +307,7 @@ class OdooClient:
             "name": name,
             "res_model": TICKET_MODEL,
             "res_id": ticket_id,
-            "datas": base64.b64encode(data).decode("ascii"),
+            # Called `datas` before Odoo 20.
+            "raw": base64.b64encode(data).decode("ascii"),
         }
         return int(self._write(ATTACHMENT_MODEL, "create", [values])[0])
