@@ -23,7 +23,7 @@ Profile = Literal["test", "prod"]
 # Which Proton Pass item holds the credentials of each Odoo instance.
 PROFILE_SECRETS: dict[str, tuple[str, str]] = {
     "test": ("Report Service", "Odoo API Test"),
-    "prod": ("Smart Home Agent", "Odoo API"),
+    "prod": ("Report Service", "Odoo API RRS Bridge"),
 }
 
 

@@ -146,8 +146,11 @@ def test_values_never_carry_address_fields(reports_dir) -> None:
         "source",
         "count",
         "last_occurred",
+        "user_id",
         "partner_id",
     }
+    # Nobody is responsible until a person takes the ticket.
+    assert values["user_id"] is False
 
 
 def test_truncated_lists_say_how_much_is_hidden(reports_dir) -> None:

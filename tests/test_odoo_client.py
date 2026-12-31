@@ -87,7 +87,7 @@ def test_attachment_is_base64_encoded() -> None:
 
     _, _, args, _ = client.calls[0]
     values = args[0][0]
-    assert values["datas"] == "aGVsbG8="
+    assert values["raw"] == "aGVsbG8="
     assert values["res_model"] == "helpdesk.ticket"
     assert values["res_id"] == 5
 

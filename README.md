@@ -160,7 +160,11 @@ No credentials live on disk. The profile selects a Proton Pass item read through
 | Profile | Vault | Item |
 | --- | --- | --- |
 | `test` | `Report Service` | `Odoo API Test` |
-| `prod` | `Smart Home Agent` | `Odoo API` |
+| `prod` | `Report Service` | `Odoo API RRS Bridge` |
+
+The Odoo must be version 20 with the `pinout_helpdesk` module, which adds the ticket
+fields `source`, `count` and `last_occurred`. The API user needs Internal User and
+Helpdesk User, nothing more.
 
 Odoo refuses `message_post` when the user behind the API key has no e-mail
 address. Give that user one, or set `RRSB_NOTE_EMAIL_FROM`.
